@@ -1,6 +1,6 @@
 # NUS-ISS MSc Data Science – Group Project 3- Business Analytics Practice - Google Playstore Review Prediction
 
-# 📱 Leveraging Prediction Models & Sentiment Analysis for Investment Decisions in Mobile Apps
+# Leveraging Prediction Models & Sentiment Analysis for Investment Decisions in Mobile Apps
 
 This repository accompanies a group analytics project completed as part of  
 **EBA5002 – Business Analytics Practice (NUS-ISS)**.
@@ -9,7 +9,7 @@ The project explores how **predictive analytics and sentiment analysis** can be 
 
 ---
 
-## 🧠 Project Overview
+## Project Overview
 
 With over two million mobile apps competing for user attention, early identification of high-growth apps is critical for investors and advertisers.
 
@@ -22,7 +22,7 @@ The solution integrates structured app metadata with unstructured user reviews a
 
 ---
 
-## 🎯 Business & Technical Objectives
+## Business & Technical Objectives
 
 **Business Objectives**
 - Identify mobile apps with strong growth potential for investment or advertising
@@ -37,18 +37,18 @@ The solution integrates structured app metadata with unstructured user reviews a
 
 ---
 
-## 🧩 Methodology Summary
+## Methodology Summary
 
-### 📊 Data Sources
+### Data Sources
 - Google Play Store app metadata (ratings, installs, price, category, updates)
 - Google Play Store user reviews (translated review text and sentiment)
 
-### 🔧 Data Processing
+### Data Processing
 - Data cleaning and standardization
 - Feature engineering (e.g. app freshness, install thresholds)
 - Encoding and normalization for machine learning models
 
-### 🤖 Predictive Modelling
+### Predictive Modelling
 Models evaluated include:
 - Decision Tree
 - Random Forest
@@ -62,14 +62,14 @@ Evaluation metrics:
 - Recall
 - ROC-AUC
 
-### 💬 Sentiment Analysis & Topic Modelling
+### Sentiment Analysis & Topic Modelling
 - Manual annotation of review samples to establish a gold standard
 - Sentiment classification using Naive Bayes and SVM
 - Topic modelling using LDA to extract positive and negative themes
 
 ---
 
-## 📈 Key Results & Insights
+## Key Results & Insights
 
 - **XGBoost** and **MLP** emerged as the strongest individual predictive models
 - A **hard-voting ensemble** of MLP + XGBoost achieved the highest precision
@@ -79,7 +79,7 @@ Evaluation metrics:
 
 ---
 
-## 👤 My Contribution
+## My Contribution
 
 Within the group project, my primary contributions focused on the **predictive analytics pipeline**, including:
 
